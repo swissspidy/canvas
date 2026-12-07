@@ -19,15 +19,15 @@
     "e2e:webmcp": "node scripts/build-web.mjs && tsx scripts/e2e-webmcp.mjs"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "^4.0.110",
-    "@ai-sdk/google": "^4.0.128",
-    "@ai-sdk/openai": "^4.0.125",
-    "@ai-sdk/togetherai": "^3.0.98",
-    "@ai-sdk/xai": "^5.0.52",
-    "@ai-sdk/zai": "^3.0.59",
+    "@ai-sdk/anthropic": "^4.0.114",
+    "@ai-sdk/google": "^4.0.132",
+    "@ai-sdk/openai": "^4.0.129",
+    "@ai-sdk/togetherai": "^3.0.102",
+    "@ai-sdk/xai": "^5.0.57",
+    "@ai-sdk/zai": "^3.0.63",
     "@resvg/resvg-js": "^2.6.2",
     "ai": "^7.0.183",
-    "undici": "^8.13.1",
+    "undici": "^8.14.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
